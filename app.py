@@ -114,6 +114,14 @@ def predict_amr(
 
 st.title("Antibiotic Resistance Gene Burden Prediction for Salmonella isolate")
 
+import streamlit as st
+
+st.image(
+    "images/Salmonella image-png.png",
+    caption="Illustrative visualisation of Salmonella bacteria",
+    use_container_width=True
+)
+
 st.write(
     "Enter the details of the Salmonella isolate "
     "to predict its AMR gene burden nature"
